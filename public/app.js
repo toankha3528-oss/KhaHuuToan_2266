@@ -188,7 +188,7 @@ async function renderHome(root) {
           </div>
         </div>
         <div class="hero-visual">
-          <img src="/assets/laptops/macbook-pro.svg" alt="Apple MacBook Pro 14 M4 nổi bật" />
+          <img src="/assets/laptops/macbook-pro.jpg" alt="Apple MacBook Pro 14 M4 nổi bật" />
         </div>
       </section>
 
