@@ -1,0 +1,17 @@
+{
+  "name": "kht-laptop-store",
+  "version": "1.0.0",
+  "description": "Website thương mại điện tử bán Laptop - Dự án môn Quản lý dự án CNTT (SCRUM - KhaHuuToan_2266)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "keywords": ["laptop", "ecommerce", "scrum", "nodejs", "express", "sqlite"],
+  "author": "Kha Hữu Toàn (MSSV: 2266) - Nhóm SCRUM",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
