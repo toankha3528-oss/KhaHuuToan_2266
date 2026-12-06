@@ -411,10 +411,13 @@ img { max-width: 100%; display: block; }
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
-  .header-inner { flex-wrap: wrap; }
+  .container { padding: 0 14px; }
+  .header-inner { flex-wrap: wrap; gap: 10px; }
+  .nav-actions { flex-wrap: wrap; gap: 8px; width: 100%; justify-content: flex-start; }
   .search-bar { order: 3; max-width: 100%; width: 100%; }
-  .hero { grid-template-columns: 1fr; padding: 24px; }
-  .hero h1 { font-size: 26px; }
+  .hero { grid-template-columns: 1fr; padding: 20px; }
+  .hero h1 { font-size: 24px; }
+  .hero-stats { flex-wrap: wrap; gap: 16px; }
   .catalog-layout, .detail-grid, .cart-layout { grid-template-columns: 1fr; }
   .filter-panel { position: static; }
   .product-grid, .catalog-grid { grid-template-columns: repeat(2, 1fr); }

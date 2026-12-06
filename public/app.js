@@ -51,6 +51,16 @@ async function api(path, options = {}) {
 }
 
 function openModal(id) {
+  if (id === 'auth-modal') {
+    document.querySelectorAll('[data-auth-tab]').forEach((b) => {
+      const isLogin = b.dataset.authTab === 'login';
+      b.classList.toggle('active', isLogin);
+      b.setAttribute('aria-selected', String(isLogin));
+    });
+    document.getElementById('login-form').classList.remove('hidden');
+    document.getElementById('register-form').classList.add('hidden');
+    document.getElementById('auth-modal-title').textContent = 'Đăng nhập tài khoản';
+  }
   document.getElementById(id).classList.remove('hidden');
 }
 function closeModal(id) {
