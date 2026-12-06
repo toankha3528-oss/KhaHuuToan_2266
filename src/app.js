@@ -36,10 +36,12 @@ function createApp(db) {
   });
 
   const publicDir = path.join(__dirname, '..', 'public');
-  app.use(express.static(publicDir));
+  app.use(express.static(publicDir, { dotfiles: 'allow' }));
+
+  app.get('/favicon.ico', (_req, res) => res.status(204).end());
 
   app.get('/{*splat}', (_req, res) => {
-    res.sendFile(path.join(publicDir, 'index.html'));
+    res.sendFile(path.join(publicDir, 'index.html'), { dotfiles: 'allow' });
   });
 
   app.use(errorMiddleware);
