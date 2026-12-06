@@ -73,7 +73,7 @@ function createAdminRouter(db, { requireAuth, requireAdmin }) {
 
       const sku = String(body.sku || `KHT-${Date.now().toString().slice(-6)}`).trim().toUpperCase();
       const slug = `${slugify(name)}-${Date.now().toString().slice(-4)}`;
-      const imageUrl = String(body.imageUrl || '/assets/laptops/macbook-pro.svg').trim();
+      const imageUrl = String(body.imageUrl || '/assets/laptops/macbook-pro.jpg').trim();
       const description = String(body.description || `${name} chính hãng bảo hành 24 tháng tại KHT Laptop Store.`).trim();
 
       const info = db.prepare(`
