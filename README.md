@@ -1,6 +1,6 @@
 # KHT Laptop Store (`KhaHuuToan_2266`)
 
-Hệ thống **Website Thương Mại Điện Tử Bán Laptop Chính Hãng** được quản lý theo quy trình **Agile/Scrum** kết nối trực tiếp với **Jira (`SCRUM`)** và **GitHub (`toankha3528-oss/KhaHuuToan_2266`)**.
+Đồ án giữa kỳ cá nhân **Website Thương Mại Điện Tử Bán Laptop Chính Hãng** — Sinh viên thực hiện: **Kha Hữu Toàn (MSSV: 2380602266)**, Trường Đại học Công nghệ TP.HCM (**HUTECH**). Dự án được quản lý theo quy trình **Agile/Scrum** kết nối trực tiếp với **Jira (`SCRUM`)** và **GitHub (`toankha3528-oss/KhaHuuToan_2266`)**.
 
 ## 1. Tính năng hoàn thiện (100% 27 hạng mục Jira `SCRUM-1` → `SCRUM-27`)
 - **Frontend UI (`SCRUM-1`, `SCRUM-8`, `SCRUM-22`):** Trang chủ hiện đại, sản phẩm nổi bật, danh mục nhanh, thanh tìm kiếm toàn trang, thiết kế responsive mobile-first.
