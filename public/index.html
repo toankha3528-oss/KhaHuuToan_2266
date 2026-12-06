@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KHT Laptop Store — Hệ Thống Bán Lẻ Laptop Chính Hãng</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Chuyển tới nội dung chính</a>
+
+  <!-- Top Utility Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Showroom: 475A Điện Biên Phủ, Bình Thạnh, TP.HCM · Hotline: 1900 2266</span>
+      <div class="topbar-links">
+        <span>Bảo hành chính hãng 24 tháng</span>
+        <span>·</span>
+        <a href="/api/docs/openapi.json" target="_blank" rel="noopener">OpenAPI Docs</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="KHT Laptop Store Trang chủ">
+        <span class="brand-mark" aria-hidden="true">KHT</span>
+        <span class="brand-text">
+          <strong>KHT Laptop</strong>
+          <small>Chính hãng · Chuẩn cấu hình</small>
+        </span>
+      </a>
+
+      <form id="global-search-form" class="search-bar" role="search">
+        <label for="global-search-input" class="sr-only">Tìm kiếm laptop</label>
+        <input
+          id="global-search-input"
+          type="search"
+          placeholder="Tìm theo tên máy, hãng (MacBook, Dell, ROG...), CPU, RTX..."
+          autocomplete="off"
+        />
+        <button type="submit" aria-label="Tìm kiếm">Tìm</button>
+      </form>
+
+      <nav class="nav-actions" aria-label="Điều hướng chính">
+        <a href="#home" class="nav-link" data-nav="home">Trang chủ</a>
+        <a href="#products" class="nav-link" data-nav="products">Sản phẩm</a>
+        <a href="#admin" class="nav-link hidden" id="nav-admin-link" data-nav="admin">Quản trị</a>
+        <a href="#cart" class="cart-btn" aria-label="Giỏ hàng" data-nav="cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span>Giỏ hàng</span>
+          <span class="badge-count" id="cart-count">0</span>
+        </a>
+        <button type="button" class="btn btn-outline btn-sm" id="auth-nav-btn">Đăng nhập</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main App View -->
+  <main id="main-content" class="main-content" tabindex="-1"></main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-mark">KHT</span>
+          <span class="brand-text">
+            <strong>KHT Laptop Store</strong>
+            <small>Dự án Quản lý dự án CNTT · Jira SCRUM</small>
+          </span>
+        </div>
+        <p class="footer-desc">
+          Hệ thống thương mại điện tử chuyên cung cấp laptop học tập, văn phòng, lập trình, gaming và đồ họa chính hãng với quy trình quản lý chuẩn Scrum.
+        </p>
+      </div>
+      <div>
+        <h4>Danh mục nổi bật</h4>
+        <ul>
+          <li><a href="#products?category=gaming">Laptop Gaming RTX</a></li>
+          <li><a href="#products?category=van-phong">Laptop Văn phòng</a></li>
+          <li><a href="#products?category=mong-nhe">Laptop Mỏng nhẹ OLED</a></li>
+          <li><a href="#products?category=do-hoa">Laptop Đồ họa - Kỹ thuật</a></li>
+          <li><a href="#products?category=macbook">MacBook Apple Silicon</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Chính sách & Hỗ trợ</h4>
+        <ul>
+          <li>Bảo hành chính hãng 24 tháng</li>
+          <li>1 đổi 1 trong 15 ngày đầu</li>
+          <li>Miễn phí giao hàng đơn từ 15 triệu</li>
+          <li>Hỗ trợ kỹ thuật & cài đặt phần mềm</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Liên hệ & Tài khoản demo</h4>
+        <ul>
+          <li>Admin: <code>admin@khtlaptop.vn</code> / <code>Admin@123456</code></li>
+          <li>Khách: <code>khachhang@khtlaptop.vn</code> / <code>User@123456</code></li>
+          <li>GitHub: <a href="https://github.com/toankha3528-oss/KhaHuuToan_2266" target="_blank" rel="noopener">toankha3528-oss/KhaHuuToan_2266</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 KHT Laptop Store — Kha Hữu Toàn (MSSV: 2266) & Nhóm SCRUM.</span>
+        <span>Node.js · Express · SQLite · OpenAPI 3.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+    <div class="modal-backdrop" data-close-modal="auth-modal"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="auth-modal-title">Đăng nhập tài khoản</h2>
+        <button type="button" class="icon-btn" data-close-modal="auth-modal" aria-label="Đóng">✕</button>
+      </div>
+      <div class="tab-switch" role="tablist">
+        <button type="button" class="tab-btn active" data-auth-tab="login" role="tab" aria-selected="true">Đăng nhập</button>
+        <button type="button" class="tab-btn" data-auth-tab="register" role="tab" aria-selected="false">Đăng ký</button>
+      </div>
+
+      <form id="login-form" class="form-stack">
+        <div class="field">
+          <label for="login-email">Email</label>
+          <input id="login-email" type="email" required placeholder="khachhang@khtlaptop.vn" />
+        </div>
+        <div class="field">
+          <label for="login-password">Mật khẩu</label>
+          <input id="login-password" type="password" required placeholder="Nhập mật khẩu" />
+        </div>
+        <div class="demo-fill-row">
+          <span>Điền nhanh tài khoản demo:</span>
+          <button type="button" class="chip-btn" id="fill-customer-btn">Khách hàng</button>
+          <button type="button" class="chip-btn" id="fill-admin-btn">Quản trị (Admin)</button>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Đăng nhập</button>
+      </form>
+
+      <form id="register-form" class="form-stack hidden">
+        <div class="field">
+          <label for="reg-name">Họ và tên</label>
+          <input id="reg-name" type="text" required placeholder="Nguyễn Văn A" />
+        </div>
+        <div class="field">
+          <label for="reg-email">Email</label>
+          <input id="reg-email" type="email" required placeholder="email@example.com" />
+        </div>
+        <div class="field">
+          <label for="reg-phone">Số điện thoại</label>
+          <input id="reg-phone" type="tel" placeholder="0909123456" />
+        </div>
+        <div class="field">
+          <label for="reg-password">Mật khẩu (tối thiểu 6 ký tự)</label>
+          <input id="reg-password" type="password" required minlength="6" placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Tạo tài khoản</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Product Modal -->
+  <div id="product-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="product-modal-title">
+    <div class="modal-backdrop" data-close-modal="product-modal"></div>
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h2 id="product-modal-title">Thêm sản phẩm Laptop mới</h2>
+        <button type="button" class="icon-btn" data-close-modal="product-modal" aria-label="Đóng">✕</button>
+      </div>
+      <form id="admin-product-form" class="form-grid">
+        <input type="hidden" id="prod-id" />
+        <div class="field span-2">
+          <label for="prod-name">Tên sản phẩm *</label>
+          <input id="prod-name" required placeholder="VD: ASUS Zenbook 14 OLED Ultra 7" />
+        </div>
+        <div class="field">
+          <label for="prod-sku">Mã SKU</label>
+          <input id="prod-sku" placeholder="KHT-ASUS-001" />
+        </div>
+        <div class="field">
+          <label for="prod-brand">Thương hiệu *</label>
+          <select id="prod-brand" required>
+            <option value="Apple">Apple</option>
+            <option value="ASUS">ASUS</option>
+            <option value="Dell">Dell</option>
+            <option value="Lenovo">Lenovo</option>
+            <option value="HP">HP</option>
+            <option value="MSI">MSI</option>
+            <option value="Acer">Acer</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="prod-category">Danh mục *</label>
+          <select id="prod-category" required></select>
+        </div>
+        <div class="field">
+          <label for="prod-stock">Tồn kho *</label>
+          <input id="prod-stock" type="number" min="0" value="10" required />
+        </div>
+        <div class="field">
+          <label for="prod-price">Giá bán (VNĐ) *</label>
+          <input id="prod-price" type="number" min="0" step="100000" required />
+        </div>
+        <div class="field">
+          <label for="prod-original-price">Giá niêm yết (VNĐ)</label>
+          <input id="prod-original-price" type="number" min="0" step="100000" />
+        </div>
+        <div class="field">
+          <label for="prod-cpu">CPU *</label>
+          <input id="prod-cpu" required placeholder="Intel Core Ultra 7 155H" />
+        </div>
+        <div class="field">
+          <label for="prod-ram">RAM *</label>
+          <input id="prod-ram" required placeholder="16GB LPDDR5X" />
+        </div>
+        <div class="field">
+          <label for="prod-storage">Ổ cứng SSD *</label>
+          <input id="prod-storage" required placeholder="512GB SSD NVMe" />
+        </div>
+        <div class="field">
+          <label for="prod-gpu">Card đồ họa (GPU)</label>
+          <input id="prod-gpu" placeholder="NVIDIA RTX 4060 8GB" />
+        </div>
+        <div class="field">
+          <label for="prod-screen">Màn hình</label>
+          <input id="prod-screen" placeholder='14" 2.8K OLED 120Hz' />
+        </div>
+        <div class="field">
+          <label for="prod-badge">Nhãn nổi bật</label>
+          <input id="prod-badge" placeholder="Mới / Bán chạy / Giảm 10%" />
+        </div>
+        <div class="field span-2">
+          <label for="prod-description">Mô tả chi tiết</label>
+          <textarea id="prod-description" rows="3" placeholder="Mô tả đặc điểm nổi bật của laptop..."></textarea>
+        </div>
+        <div class="field span-2 checkbox-row">
+          <label><input type="checkbox" id="prod-featured" /> Hiển thị trong mục Laptop nổi bật trang chủ</label>
+        </div>
+        <div class="modal-footer span-2">
+          <button type="button" class="btn btn-outline" data-close-modal="product-modal">Hủy</button>
+          <button type="submit" class="btn btn-primary">Lưu sản phẩm</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
